@@ -1,5 +1,7 @@
 # .NET MAUI iOS: Label.TextDecorations is ignored with FormattedText
 
+Reported as [dotnet/maui#42423](https://github.com/dotnet/maui/issues/42423).
+
 On iOS, `TextDecorations` set on a `Label` does not reach the `Span`s of its `FormattedText`, so no underline or strikethrough shows.
 
 ```sh
