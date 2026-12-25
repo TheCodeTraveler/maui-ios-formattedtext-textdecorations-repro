@@ -17,3 +17,7 @@ It builds the app, creates an iOS 27.2 simulator, reads the `AttributedText` of 
 The workflow is green only when the bug reproduces and the other two legs behave.
 
 Versions: .NET SDK 11.0.100, workload set 11.0.100.1, Microsoft.Maui.Controls 11.0.20, Xcode 27.2, iOS 27.2 simulator (iPhone 17 Pro). Needs an Apple silicon Mac.
+
+<img src="docs/screen.png" width="300" alt="The bug labels have no underline or strikethrough; the control and workaround labels do">
+
+CI run: https://github.com/TheCodeTraveler/maui-ios-formattedtext-textdecorations-repro/actions/runs/51729157309
